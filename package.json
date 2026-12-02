@@ -56,7 +56,7 @@
   },
   "devDependencies": {
     "eslint": "^10.11.0",
-    "eslint-plugin-n": "^18.4.0",
+    "eslint-plugin-n": "^18.6.0",
     "remark-cli": "^12.0.0",
     "ybiq": "^22.2.0"
   },
